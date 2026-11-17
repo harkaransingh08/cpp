@@ -176,44 +176,44 @@
 
 
 
-#include <stdio.h>
+// #include <stdio.h>
 
-int main()
-{
-    int n = 5;
-    for (int i = 0; i < 2*5; i++)
-    {
-        for (int j = 0; j < 2*5; j++)
-        {
-            printf(" ");
-            if (i+j==n)
-            {
-                printf("&");
-            }
-            else if (i-j==n)
-            {
-                printf("&");
-            }
-             else if (j-i==n)
-            {
-                printf("&");
-            }
-            else if (j+i==3*n-2) 
-            {
-                printf("&");
-            }
-            else
-            {
-                printf(" ");
-            }
-        }
+// int main()
+// {
+//     int n = 5;
+//     for (int i = 0; i < 2*5; i++)
+//     {
+//         for (int j = 0; j < 2*5; j++)
+//         {
+//             printf(" ");
+//             if (i+j==n)
+//             {
+//                 printf("&");
+//             }
+//             else if (i-j==n)
+//             {
+//                 printf("&");
+//             }
+//              else if (j-i==n)
+//             {
+//                 printf("&");
+//             }
+//             else if (j+i==3*n-2) 
+//             {
+//                 printf("&");
+//             }
+//             else
+//             {
+//                 printf(" ");
+//             }
+//         }
         
-        printf("\n");
+//         printf("\n");
         
-    }
+//     }
     
-    return 0;
-}
+//     return 0;
+// }
 
 
 
@@ -321,14 +321,70 @@ int main()
 
 
 
+// #include <stdio.h>
+
+// int main()
+// {
+//     int arr[]= {1,2,3,4,5};
+//     int n = 5;
+//     int i = 0;
+//     int j = n-1;
+//     while (i<j)
+//     {
+//         int temp = arr[i];
+//         arr[i] = arr[j];
+//         arr[j] = temp;
+//         i++;
+//         j--;
+//     }
+//     for (int i = 0; i < n; i++)
+//     {
+//         printf("%d",arr[i]);
+//     }
+    
+//     return 0;
+// }
 
 
 
 
 
+// #include <stdio.h>
+
+// int main()
+// {
+//     int n = 5;
+//     int arr[] = {3,3,4,5,6};
+//     int reverse[100];
+//     int i = 0;
+
+//     for (int i = n-1; i >= 0; i--)
+//     {
+//         printf("%d ",arr[i]);
+        
+//     }
+    
+//     // printf("%d",reverse[n]);
+    
+
+//     return 0;
+// }
 
 
 
+
+
+#include <stdio.h>
+
+int main()
+{
+    int n = 5;
+    int arr[] = {1,2,3,4,5};
+    int swap = 2;
+    
+    
+    return 0;
+}
 
 
 

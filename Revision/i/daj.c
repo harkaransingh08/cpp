@@ -380,8 +380,12 @@ int main()
 {
     int n = 5;
     int arr[] = {1,2,3,4,5};
-    int swap = 2;
-    
+    int swap[5];
+    int i = 0;
+    for (int i = 0; i <= n; i++)
+    {
+
+    }
     
     return 0;
 }

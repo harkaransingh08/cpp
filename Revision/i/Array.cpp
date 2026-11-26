@@ -111,6 +111,17 @@
 using namespace std;
 int main(){
     int arr[9] = {1,1,2,2,2,3,3,3,3};
+    int i = 0;
+    for (int j = 1; j < 9; j++)
+    {
+        if (arr[i]!=arr[j])
+        {
+            arr[i] = arr[j];
+            i++;
+        }
+        
+    }
+    cout<<arr[i]<<endl;
     
     return 0 ;
 }

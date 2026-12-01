@@ -107,33 +107,228 @@
 
 
 
+// # include <iostream>
+// using namespace std;
+// int main(){
+//     int arr[9] = {1,1,2,2,2,3,3,3,3};
+//     int i = 0;
+//     for (int j = 1; j < 9; j++)
+//     {
+//         if (arr[i]!=arr[j])
+//         {
+//             arr[i] = arr[j];
+//             i++;
+//         }
+        
+//     }
+//     cout<<arr[i]<<endl;
+    
+//     return 0 ;
+// }
+
+
+
+
+
+// #include <iostream>
+// using namespace std;
+
+// int main() {
+//     int n;
+//     cin >> n;
+
+//     int arr[100];
+//     for (int i = 0; i < n; i++) {
+//         cin >> arr[i];
+//     }
+
+//     // Print all elements on one line
+//     for (int i = 0; i < n; i++) {
+//         cout << arr[i] << " ";
+//     }
+//     cout << endl;
+
+//     int sum = 0;
+//     int maxVal = arr[0];
+//     for (int i = 0; i < n; i++) {
+//         sum += arr[i];
+//         if (arr[i] > maxVal) {
+//             maxVal = arr[i];
+//         }
+//     }
+
+//     cout << "Sum = " << sum << endl;
+//     cout << "Max = " << maxVal << endl;
+//     return 0;
+// }
+
+
+
+
+
+// # include <iostream>
+// using namespace std;
+// int main(){
+//     cout<<"ENTER NUMBERS OF ELEMENTS"<<endl;
+//     int n ;
+//     cin>>n;
+//     cout<<"ENTER THE ELEMENTS"<<endl;
+//     int arr[n];
+
+//     for (int i = 0; i < n; i++)
+//     {
+//         cin>>arr[i];
+//     }
+//     for (int j = 0; j < n; j++)
+//     {
+//         cout<<arr[j]<<" ";
+//     }
+//     int min = arr[0];
+
+//     for (int k = 0; k < n; k++)
+//     {
+//         if (min>arr[k])
+//         {
+//             min = arr[k];
+            
+//         }
+        
+//     }
+//     cout<<"Min = "<<min<<endl;
+//     return 0 ;
+// }
+
+
+
+
+
+// # include <iostream>
+// using namespace std;
+// int main(){
+//     cout<<"ENTER THE NUMBER OF ELEMENTS"<<endl;
+//     int n;
+//     cin>>n;
+//     cout<<"ENTER THE ELEMENTS"<<endl;
+//     int arr[n];
+//     for (int i = 0; i < n; i++)
+//     {
+//         cin>>arr[i];
+//     }
+//     for (int j = n-1; j >= 0; j--)
+//     {
+//         cout<<arr[j]<<" ";
+//     }
+//     cout<<endl;
+//     int min = arr[0];
+//     for (int k = 0; k < n; k++)
+//     {
+//         if (min>arr[k])
+//         {
+//             min = arr[k];
+//         }
+        
+//     }
+//     cout<<"MIN = "<<min<<endl;
+
+//     return 0 ;
+// }
+
+
+
+// # include <iostream>
+// using namespace std;
+// int main(){
+//     cout<<"ENTER THE NUMBERS OF ELEMENTS"<<endl;
+//     int n;
+//     cin>>n;
+//     cout<<"ENTER THE ELEMENTS"<<endl;
+//     int arr[n];
+//     int count = 0;
+//     for (int i = 0; i < n; i++)
+//     {
+//         cin>>arr[i];
+//     }
+//     for (int k = n-1; k >= 0; k--)
+//     {
+//         if (arr[k]%2 == 0)
+//         {
+//             cout<<arr[k]<<" ";
+//             count++;
+//         }
+//     }
+//     cout<<endl;
+//     cout<<"Count = "<<count<<endl;
+//     return 0 ;
+// }
+
+
+
+
+
+
+
+
+
+// #include <iostream>
+// using namespace std;
+
+// int main() {
+//     cout << "ENTER THE NUMBER OF ELEMENTS" << endl;
+
+//     int n;
+//     cin >> n;
+
+//     int arr[n];
+
+//     cout << "ENTER THE ELEMENTS" << endl;
+
+//     for (int i = 0; i < n; i++) {
+//         cin >> arr[i];
+//     }
+
+//     int largest_Even = 0;
+//     bool found = false;
+
+//     for (int j = 0; j < n; j++) {
+//         if (arr[j] % 2 == 0) {
+
+//             if (found == false || arr[j] > largest_Even) {
+//                 largest_Even = arr[j];
+//                 found = true;
+//             }
+//         }
+//     }
+
+//     if (found) {
+//         cout << "Largest Even = " << largest_Even << endl;
+//     }
+//     else {
+//         cout << "No even number" << endl;
+//     }
+
+//     return 0;
+// }
+
+   
+
+
+
 # include <iostream>
 using namespace std;
 int main(){
-    int arr[9] = {1,1,2,2,2,3,3,3,3};
-    int i = 0;
-    for (int j = 1; j < 9; j++)
+    cout<<"ENTER THE NUMBERS OF ELEMENTS"<<endl;
+    int n;
+    cin>>n;
+    int arr[n];
+    cout<<"ENTER THE ELEMENTS"<<endl;
+    for (int i = 0; i < n; i++)
     {
-        if (arr[i]!=arr[j])
-        {
-            arr[i] = arr[j];
-            i++;
-        }
-        
+        cin>>arr[i];
     }
-    cout<<arr[i]<<endl;
     
+
     return 0 ;
 }
-
-
-
-
-
-
-
-
-
 
 
 

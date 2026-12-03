@@ -313,22 +313,197 @@
 
 
 
+// # include <iostream>
+// using namespace std;
+// int main(){
+//     cout<<"ENTER THE NUMBERS OF ELEMENTS"<<endl;
+//     int n;
+//     cin>>n;
+//     int arr[n];
+//     cout<<"ENTER THE ELEMENTS"<<endl;
+//     for (int i = 0; i < n; i++)
+//     {
+//         cin>>arr[i];
+//     }
+//     cout<<"ENTER THE NUMBER YOU WANT TO FIND"<<endl;
+//     int FindNum;
+//     cin>>FindNum;
+    
+
+//     int first = 0;
+//     int last = 0;
+//     int NotFound = -1;
+//     // FOR THE FIRST NUMBER 
+
+//     for (int i = 0; i < n; i++)
+//     {
+//         if (FindNum == arr[i])
+//         {
+//             first = i;
+//             break;
+//         }
+//         else if (FindNum != arr[i])
+//         {
+//             first = NotFound;
+//         }
+        
+        
+//     }
+//     // FOR THE SECOND ELEMENT
+//     for (int i = n-1; i >= 0; i--)
+//     {
+//         if (FindNum == arr[i])
+//         {
+//             last = i;
+//             break;
+//         }
+//          else if (FindNum != arr[i])
+//         {
+//            last = NotFound;
+//         }
+        
+//     }
+    
+//     cout<<"First = "<<first<<endl;
+//     cout<<"Last = "<<last<<endl;
+
+//     return 0 ;
+// }
+
+
+
+
+// # include <iostream>
+// using namespace std;
+// int main(){
+//     cout<<"ENTER THE NUMBERS OF ELEMENTS"<<endl;
+//     int n;
+//     cin>>n;
+//     int arr[n];
+//     cout<<"ENTER THE ELEMENTS"<<endl;
+//     for (int i = 0; i < n; i++)
+//     {
+//         cin>>arr[i];
+//     }
+//     float avg = 0;
+//     for (int j = 0 ; j < n; j++)
+//     {
+//         avg += arr[j];
+//     }
+//     avg /= n;
+//     int count = 0;
+//     for (int k = 0; k < n; k++)
+//     {
+//         if (arr[k]>avg)
+//         {
+//             count++;
+//         }
+        
+//     }
+//     cout<<"Average = "<<avg<<endl;
+//     cout<<"Count = "<<count<<endl;
+
+//     return 0 ;
+// }
+
+
+
+// # include <iostream>
+// using namespace std;
+// int main(){
+//     cout<<"ENTER THE NUMBER OF ELEMENTS"<<endl;
+//     int n;
+//     cin>>n;
+//     int arr[100];
+//     cout<<"ENTER THE ELEMENTS OF ARRAY"<<endl;
+//     for (int i = 0; i < n; i++)
+//     {
+//         cin>>arr[i];
+//     }
+//     bool sorted = true;
+//     for (int i = 0; i < n; i++)
+//     {
+//         for (int j = i + 1; j < n; j++) {
+
+//             if (arr[i] > arr[j]) {
+//                 sorted = false;
+//                 break;
+//             }
+//              if (sorted == false) {
+//             break;
+//         }
+//         }
+//     }
+        
+//     if (sorted == true )
+//     {
+//         cout<<"Sorted"<<endl;
+//     }
+//     else if(sorted == false){
+//         cout<<"Not sorted"<<endl;
+//     }
+    
+    
+//     return 0 ;
+// }
+
+
+
+
+// # include <iostream>
+// using namespace std;
+// int main(){
+//     cout<<"ENTER THE NUMBER OF ELEMENTS"<<endl;
+//     int n;
+//     cin>>n;
+//     cout<<"ENTER THE ELEMENTS OF ARRAY"<<endl;
+//     int arr[100];
+//     for (int k = 0; k < n; k++)
+//     {
+//         cin>>arr[k];
+//     }
+//     int result = -1;
+//     for (int i = 0; i < n-1; i++)
+//     {
+//         if (arr[i]>arr[i+1])
+//         {
+//             result = i;
+//             break;
+//         }
+        
+//     }
+//     cout<<result<<endl;
+//     return 0 ;
+// }
+
+
+
 # include <iostream>
 using namespace std;
 int main(){
-    cout<<"ENTER THE NUMBERS OF ELEMENTS"<<endl;
     int n;
     cin>>n;
-    int arr[n];
-    cout<<"ENTER THE ELEMENTS"<<endl;
+    int arr[100];
     for (int i = 0; i < n; i++)
     {
         cin>>arr[i];
     }
     
-
+    int result = -1;
+    for (int i = 0; i < n-1; i++)
+    {
+        if (arr[i]>arr[i+1])
+        {
+            result = arr[i];
+        }
+        
+    }
+    cout<<result<<endl;
     return 0 ;
 }
+
+
+
 
 
 

@@ -1,1 +1,2 @@
-cout<<arr[i]<<" \n";
+
+        cout<<"Sorted"<<endl;

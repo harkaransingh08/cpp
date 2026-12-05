@@ -478,35 +478,69 @@
 
 
 
-# include <iostream>
-using namespace std;
-int main(){
-    int n;
-    cin>>n;
-    int arr[100];
-    for (int i = 0; i < n; i++)
-    {
-        cin>>arr[i];
-    }
-    
-    int result = -1;
-    for (int i = 0; i < n-1; i++)
-    {
-        if (arr[i]>arr[i+1])
-        {
-            result = arr[i];
-        }
+// #include <iostream>
+// using namespace std;
+
+// int main() {
+//     int n;
+//     cin >> n;
+
+//     int arr[100];
+//     for (int i = 0; i < n; i++) {
+//         cin >> arr[i];
+//     }
+
+//     int largest = arr[0];
+//     int secondLargest = -1;
+//     bool hasSecond = false;
+
+//     for (int i = 1; i < n; i++) {
+//         if (arr[i] > largest) {
+//             secondLargest = largest;
+//             hasSecond = true;          // the missing line
+//             largest = arr[i];
+//         }
+//         else if (arr[i] < largest && (hasSecond == false || arr[i] > secondLargest)) {
+//             secondLargest = arr[i];
+//             hasSecond = true;
+//         }
+//     }
+
+//     if (hasSecond) cout << secondLargest << endl;
+//     else cout << -1 << endl;
+
+//     return 0;
+// }
+
+
+
+
+
+// #include <iostream>
+// using namespace std;
+// int main(){
+//     int n;
+//     cin>>n;
+//     int x;
+//     cin>>x;
+//     int arr[100];
+//     for (int i = 0; i < n; i++)
+//     {
+//         cin>>arr[i];
+//     }
+//     int count = 0;  
+//     for (int j = 0; j < n; j++)
+//     {
+//         if (x == arr[j])
+//         {
+//             count++;
+//         }
         
-    }
-    cout<<result<<endl;
-    return 0 ;
-}
-
-
-
-
-
-
+//     }
+//     cout<<count<<endl;
+ 
+//     return 0 ;
+// }
 
 
 
